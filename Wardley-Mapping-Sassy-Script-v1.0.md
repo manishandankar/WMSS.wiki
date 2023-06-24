@@ -193,15 +193,98 @@ _Illustration(s)_
 
 <img src="https://github.com/manishandankar/WMSS/assets/29952952/121dba86-147a-416d-b420-7c6396088fc1" width="50%">
 
-### UserNeed
+### Ecosystem
 
 _Code Syntax_
 
+```ecosystem``` Name ```@visibility:```<9 to 1> ```@stage:```<1 to 4> ```@maturity:```<0 to 10> ```label``` ```@x:```<X_offset> ```@y:```<Y_offset>
+
 _Example(s)_
+
+```ecosystem``` Water Ecosystem ```@visibility:```8 ```@stage:```4 ```@maturity:```2 ```label``` ```@x:```16 ```@y:```7
 
 _Illustration(s)_
 
-<img src="" width="50%">
+<img src="https://github.com/manishandankar/WMSS/assets/29952952/c713a8f7-6d43-49e9-8832-1533a817069b" width="50%">
+
+### Build, Buy, and Outsource
+
+_Code Syntax_
+
+* ```build``` Component Name
+
+* ```buy``` Component Name
+
+* ```outsource``` Component Name
+
+_Example(s)_
+
+* ```build``` Kettle
+
+* ```buy``` Cup of Tea
+
+* ```outsource``` Water
+
+_Illustration(s)_
+
+<img src="https://github.com/manishandankar/WMSS/assets/29952952/abbee32b-c9b7-404e-9adc-9fa3653bc1a8" width="50%">
+
+### Stages of Evolution
+> _The four stages 1, 2, 3 and 4 of evolution can be labelled in the following categories:_
+> 1. _Activities_
+> 2. _Practices_
+> 3. _Data_
+> 4. _Knowledge_
+
+<img src="https://github.com/manishandankar/WMSS/assets/29952952/68019163-ea35-4518-8df6-1b294879684b" width="50%">
+
+_Code Syntax_
+
+* ```evolution``` First```->```Second```->```Third```->```Fourth
+
+OR
+
+* ```evolution``` ```@activities```
+
+* ```evolution``` ```@practices```
+
+* ```evolution``` ```@data```
+
+* ```evolution``` ```@knowledge```
+
+* ```evolution``` ```@activities``` ```@practices``` ```@data``` ```@knowledge```
+
+_Example(s)_
+
+* ```evolution``` Genesis```->```Custom-Built```->```Product(+Rental)```->```Commodity(+Utility)
+
+* ```evolution``` Novel```->```Emerging```->```Good```->```Best
+
+* ```evolution``` Unmodelled```->```Divergent```->```Convergent```->```Modelled
+
+* ```evolution``` Concept```->```Hypothesis```->```Theory```->```Accepted
+
+OR
+
+* ```evolution``` ```@activities```
+
+* ```evolution``` ```@practices```
+
+* ```evolution``` ```@data```
+
+* ```evolution``` ```@knowledge```
+
+* ```evolution``` ```@activities``` ```@practices``` ```@data``` ```@knowledge```
+
+_Illustration(s)_
+
+* Default: _Activities_
+
+<img src="https://github.com/manishandankar/WMSS/assets/29952952/02b90c65-b129-42fb-bc2a-761b5c7529be" width="50%">
+
+* Custom Labels
+
+<img src="https://github.com/manishandankar/WMSS/assets/29952952/eb42f50d-e959-4944-8087-72ae6988d678" width="50%">
 
 ### UserNeed
 
