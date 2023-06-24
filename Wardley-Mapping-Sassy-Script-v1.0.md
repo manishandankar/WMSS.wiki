@@ -27,7 +27,7 @@ _Illustration(s)_
 
 _Code Syntax_
 
-```anchor``` Name ```@visibility:```<9 to 1> ```@stage:```<1 to 4> ```@maturity:```<1 to 9>
+```anchor``` Name ```@visibility:```<9 to 1> ```@stage:```<1 to 4> ```@maturity:```<0 to 10>
 
 _Example(s)_
 
@@ -41,7 +41,7 @@ _Illustration(s)_
 
 _Code Syntax_
 
-```component``` Name ```@visibility:```<9 to 1> ```@stage:```<1 to 4> ```@maturity:```<1 to 9> ```label``` ```@x:```<X_offset> ```@y:```<Y_offset>
+```component``` Name ```@visibility:```<9 to 1> ```@stage:```<1 to 4> ```@maturity:```<0 to 10> ```label``` ```@x:```<X_offset> ```@y:```<Y_offset>
 
 _Example(s)_
 
@@ -71,7 +71,7 @@ _Illustration(s)_
 
 _Code Syntax_
 
-```evolve``` Name ```@stage:```<1 to 4> ```@maturity:```<1 to 9> ```label``` ```@x:```<X_offset> ```@y:```<Y_offset>
+```evolve``` Name ```@stage:```<1 to 4> ```@maturity:```<0 to 10> ```label``` ```@x:```<X_offset> ```@y:```<Y_offset>
 
 _Example(s)_
 
@@ -85,7 +85,7 @@ _Illustration(s)_
 
 _Code Syntax_
 
-```evolve``` Name```->```New Name ```@stage:```<1 to 4> ```@maturity:```<1 to 9> ```label``` ```@x:```<X_offset> ```@y:```<Y_offset>
+```evolve``` Name```->```New Name ```@stage:```<1 to 4> ```@maturity:```<0 to 10> ```label``` ```@x:```<X_offset> ```@y:```<Y_offset>
 
 _Example(s)_
 
@@ -101,9 +101,9 @@ _Illustration(s)_
 
 _Code Syntax_
 
-* ```evolve``` Name ```@stage:```<1 to 4> ```@maturity:```<1 to 9> ```label``` ```@x:```<X_offset> ```@y:```<Y_offset> ```inertia``` ```@position:```<0 to 1>
+* ```evolve``` Name ```@stage:```<1 to 4> ```@maturity:```<0 to 10> ```label``` ```@x:```<X_offset> ```@y:```<Y_offset> ```inertia``` ```@position:```<0 to 1>
 
-* ```evolve``` Name```->```New Name ```@stage:```<1 to 4> ```@maturity:```<1 to 9> ```label``` ```@x:```<X_offset> ```@y:```<Y_offset> ```inertia``` ```@position:```<0 to 1>
+* ```evolve``` Name```->```New Name ```@stage:```<1 to 4> ```@maturity:```<0 to 10> ```label``` ```@x:```<X_offset> ```@y:```<Y_offset> ```inertia``` ```@position:```<0 to 1>
 
 _Example(s)_
 
@@ -119,7 +119,7 @@ _Illustration(s)_
 
 _Code Syntax_
 
-```market``` Name ```@visibility:```<9 to 1> ```@stage:```<1 to 4> ```@maturity:```<1 to 9> ```label``` ```@x:```<X_offset> ```@y:```<Y_offset>
+```market``` Name ```@visibility:```<9 to 1> ```@stage:```<1 to 4> ```@maturity:```<0 to 10> ```label``` ```@x:```<X_offset> ```@y:```<Y_offset>
 
 _Example(s)_
 
@@ -129,10 +129,49 @@ _Illustration(s)_
 
 <img src="https://github.com/manishandankar/WMSS/assets/29952952/47142b08-3497-4713-97d2-dc355071765a" width="50%">
 
-### UserNeed
+### Flow
+> _The flow of information, knowledge, risk, financials, physical, social etc._
 
 _Code Syntax_
 
+Start Component```==```End Component ```@color:```<name/hex> ```@transparency:```<0 to 1>
+
+_Example(s)_
+
+Cup of Tea```==```Hot Water ```@color:```blue ```@transparency:```0.7
+
+_Illustration(s)_
+
+<img src="https://github.com/manishandankar/WMSS/assets/29952952/1069d285-d60f-4fb4-b039-321c6e5d3dcf" width="50%">
+
+### Link Components With Link Label
+> _The quantitative or qualitative information about the flow of information, risk, financials etc. can be captured while linking the components._
+
+_Code Syntax_
+
+Start Component```-'insert link label'-```End Component
+
+_Example(s)_
+
+Hot Water-'$0.10'-Kettle
+
+_Illustration(s)_
+
+<img src="https://github.com/manishandankar/WMSS/assets/29952952/50d8e726-69de-4605-81a9-f911bde2da13" width="50%">
+
+### Pipeline
+> _A pipeline consists of multiple candidate components that are alternatives to each other or complement each other._
+> _A component can be set as a pipeline with an option to add alternative components within the pipeline._
+
+_Code Syntax_
+
+1. Without alternatives
+
+- ```pipeline``` Component Name
+
+2. With alternatives
+
+- ```pipeline``` Component Name ```@start-stage:```<1 to 4> ```@start-maturity:```<0 to 10> ```@end-stage:```<1 to 4> ```@end-maturity:```<0 to 10>
 
 _Example(s)_
 
