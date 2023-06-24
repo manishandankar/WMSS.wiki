@@ -286,6 +286,28 @@ _Illustration(s)_
 
 <img src="https://github.com/manishandankar/WMSS/assets/29952952/eb42f50d-e959-4944-8087-72ae6988d678" width="50%">
 
+### Add Note
+
+_Code Syntax_
+
+```note``` Note Text ```@visibility:```<9 to 1> ```@stage:```<1 to 4> ```@maturity:```<0 to 10>
+
+_Example(s)_
+
+```note``` +Future Development ```@visibility:```8 ```@stage:```2 ```@maturity:```0.25
+
+_Illustration(s)_
+
+<img src="https://github.com/manishandankar/WMSS/assets/29952952/2ab3ad0d-5fbd-4601-aad1-61b28c6ee982" width="50%">
+
+### UserNeed
+
+_Code Syntax_
+
+_Example(s)_
+
+_Illustration(s)_
+
 ### UserNeed
 
 _Code Syntax_
