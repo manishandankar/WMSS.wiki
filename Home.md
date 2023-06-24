@@ -12,7 +12,7 @@ Let's Map!
 
 ## Specifications
 
-###### [WMSS v1.0 [Draft]](https://)
+###### [WMSS v1.0 [Draft]](https://github.com/manishandankar/WMSS/wiki/Wardley-Mapping-Sassy-Script-v1.0)
 
 
  
