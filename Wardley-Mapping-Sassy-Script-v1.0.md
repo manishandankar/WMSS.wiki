@@ -9,7 +9,7 @@ The WMSS specifications allow Wardley Mappers to express Map As Code in a contex
 
 ## Specifications
 
-### Set the title on a map
+### Set the Title on a map
 
 _Code Syntax_
 
@@ -20,8 +20,121 @@ _Example(s)_
 ```title``` My First Wardley Map
 
 _Illustration(s)_
-![image](https://github.com/manishandankar/WMSS/assets/29952952/58258d5e-b14b-40bf-9b8e-d744811a23d5)
+
+<img src="https://github.com/manishandankar/WMSS/assets/29952952/58258d5e-b14b-40bf-9b8e-d744811a23d5" width="50%">
+
+### Create an Anchor
+
+_Code Syntax_
+
+```anchor``` Name ```@visibility:```<9 to 1> ```@stage:```<1 to 4> ```@maturity:```<1 to 9>
+
+_Example(s)_
+
+```anchor``` Business ```@visibility:```9 ```@stage:```1 ```@maturity:```7
+
+_Illustration(s)_
+
+<img src="https://github.com/manishandankar/WMSS/assets/29952952/eeb0b464-dd2a-4754-9cf9-f0c3fcf69b6e" width="50%">
+
+### Create a Component
+
+_Code Syntax_
+
+```component``` Name ```@visibility:```<9 to 1> ```@stage:```<1 to 4> ```@maturity:```<1 to 9> ```label``` ```@x:```<X_offset> ```@y:```<Y_offset>
+
+_Example(s)_
+
+```component``` Cup of Tea ```@visibility:```8 ```@stage:```3 ```@maturity:```7 ```label``` ```@x:```-80 ```@y:```3
+
+_Illustration(s)_
+
+<img src="https://github.com/manishandankar/WMSS/assets/29952952/5cd9524c-9442-467e-ada7-c4eef2ce1be1" width="50%">
+
+### Link Components
+
+_Code Syntax_
+
+*  Anchor```--```End Component
+* Start Component```--```End Component
+
+_Example(s)_
+
+* Business```--```Cup of Tea
+* Cup of Tea```--```Cup
+
+_Illustration(s)_
+
+<img src="https://github.com/manishandankar/WMSS/assets/29952952/3904c050-dda4-4b86-a275-2fec6c5f82a4" width="50%">
+
+### Evolve a Component
+
+_Code Syntax_
+
+```evolve``` Name ```@stage:```<1 to 4> ```@maturity:```<1 to 9> ```label``` ```@x:```<X_offset> ```@y:```<Y_offset>
+
+_Example(s)_
+
+```evolve``` Kettle ```@stage:```3 ```@maturity:```7 ```label``` ```@x:```16 ```@y:```7
+
+_Illustration(s)_
+
+<img src="https://github.com/manishandankar/WMSS/assets/29952952/414ae93c-9619-4ff8-9adb-2a6a15b4e450" width="50%">
+
+### Evolve a Component with New Name
+
+_Code Syntax_
+
+```evolve``` Name```->```New Name ```@stage:```<1 to 4> ```@maturity:```<1 to 9> ```label``` ```@x:```<X_offset> ```@y:```<Y_offset>
+
+_Example(s)_
+
+```evolve``` Kettle```->```Standard Kettle ```@stage:```4 ```@maturity:```2 ```label``` ```@x:```16 ```@y:```7
 
 
+_Illustration(s)_
+
+<img src="https://github.com/manishandankar/WMSS/assets/29952952/c667b85d-e5e5-41af-9b0f-c5ff77b06516" width="50%">
+
+### Inertia
+> _An inertia is shown on the map for an evolving component that is likely to face resistance to change._
+
+_Code Syntax_
+
+* ```evolve``` Name ```@stage:```<1 to 4> ```@maturity:```<1 to 9> ```label``` ```@x:```<X_offset> ```@y:```<Y_offset> ```inertia``` ```@position:```<0 to 1>
+
+* ```evolve``` Name```->```New Name ```@stage:```<1 to 4> ```@maturity:```<1 to 9> ```label``` ```@x:```<X_offset> ```@y:```<Y_offset> ```inertia``` ```@position:```<0 to 1>
+
+_Example(s)_
+
+* ```evolve``` Kettle```@stage:```4 ```@maturity:```8 ```label``` ```@x:```16 ```@y:```7 ```inertia``` ```@position:```0.5
+
+* ```evolve``` Kettle```->```Standard Kettle ```@stage:```4 ```@maturity:```8 ```label``` ```@x:```16 ```@y:```7 ```inertia``` ```@position:```0.5
+
+_Illustration(s)_
+
+<img src="https://github.com/manishandankar/WMSS/assets/29952952/f71dc5b2-d943-4c56-a1da-8b6f4de71f45" width="50%">
+
+### UserNeed
+
+_Code Syntax_
 
 
+_Example(s)_
+
+
+_Illustration(s)_
+
+<img src="" width="50%">
+
+### UserNeed
+
+_Code Syntax_
+
+
+_Example(s)_
+
+
+_Illustration(s)_
+
+<img src="" width="50%">
