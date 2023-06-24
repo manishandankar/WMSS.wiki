@@ -397,15 +397,33 @@ _Illustration(s)_
 
 <img src="https://github.com/manishandankar/WMSS/assets/29952952/175f5815-8021-4bcb-8b0e-aed09114ec83" width="50%">
 
-### UserNeed
+### Exclusive Pipeline
+> _An exclusive pipeline consists of multiple candidate components that are alternatives to each other, and a choice of one means rejection of other alternatives._
+> _A component can be set as an exclusive pipeline with an option to add alternative components within the pipeline._
 
 _Code Syntax_
 
+1. Without alternatives
+
+* ```pipeline``` Component Name ```exclusive```
+
+2. With alternatives
+
+* ```pipeline``` Component Name ```@start-stage:```<1 to 4> ```@start-maturity:```<0 to 10> ```@end-stage:```<1 to 4> ```@end-maturity:```<0 to 10> ```exclusive```
+
 _Example(s)_
+
+1. Without alternatives
+
+* ```pipeline``` Tea ```exclusive```
+
+2. With alternatives
+
+* ```pipeline``` Tea ```@start-stage:```4 ```@start-maturity:```0 ```@end-stage:```4 ```@end-maturity:```7 ```exclusive```
 
 _Illustration(s)_
 
-<img src="" width="50%">
+<img src="https://github.com/manishandankar/WMSS/assets/29952952/b6115c5b-5701-42eb-a381-912e98eee9a1" width="50%">
 
 ### UserNeed
 
