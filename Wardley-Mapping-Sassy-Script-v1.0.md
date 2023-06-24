@@ -1,4 +1,4 @@
-# Wardley Mapping Sassy Script v1.0 [Draft]
+# Wardley Mapping Sassy Script v1.0
 The WMSS specifications allow Wardley Mappers to express Map As Code in a contextual manner.
 
 > **Format**
