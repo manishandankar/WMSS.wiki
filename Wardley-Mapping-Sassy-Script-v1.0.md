@@ -369,6 +369,34 @@ _Illustration(s)_
 
 <img src="https://github.com/manishandankar/WMSS/assets/29952952/99db2dff-3b8f-4c78-8dde-4f43fdb5a6a0" width="50%">
 
+### Abstracted Component
+
+_Code Syntax_
+
+```component``` Name ```@visibility:```<9 to 1> ```@stage:```<1 to 4> ```@maturity:```<0 to 10> ```label``` ```@x:```<X_offset> ```@y:```<Y_offset> ```abstracted```
+
+_Example(s)_
+
+```component``` Runtime ```@visibility:```8 ```@stage:```3 ```@maturity:```7 ```label``` ```@x:```80 ```@y:```3 ```abstracted```
+
+_Illustration(s)_
+
+<img src="https://github.com/manishandankar/WMSS/assets/29952952/8c3c2577-5e36-400a-b8c1-55e584613365" width="50%">
+
+### Future Consensus On the Adoption Of A Component
+
+_Code Syntax_
+
+```component``` Name ```@visibility:```<9 to 1> ```@stage:```<1 to 4> ```@maturity:```<0 to 10> ```@consensus:```<minority/equal/majority> ```label``` ```@x:```<X_offset> ```@y:```<Y_offset>
+
+_Example(s)_
+
+```component``` Serverless ```@visibility:```8 ```@stage:```4 ```@maturity:```3 ```@consensus:```majority ```label``` ```@x:```80 ```@y:```3
+
+_Illustration(s)_
+
+<img src="https://github.com/manishandankar/WMSS/assets/29952952/175f5815-8021-4bcb-8b0e-aed09114ec83" width="50%">
+
 ### UserNeed
 
 _Code Syntax_
@@ -388,3 +416,4 @@ _Example(s)_
 _Illustration(s)_
 
 <img src="" width="50%">
+
