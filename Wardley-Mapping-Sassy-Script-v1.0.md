@@ -300,13 +300,50 @@ _Illustration(s)_
 
 <img src="https://github.com/manishandankar/WMSS/assets/29952952/2ab3ad0d-5fbd-4601-aad1-61b28c6ee982" width="50%">
 
-### UserNeed
+### Map Style
 
 _Code Syntax_
 
+```style``` Style Name
+
 _Example(s)_
 
+```style``` ```@wardley```
+
 _Illustration(s)_
+
+<img src="https://github.com/manishandankar/WMSS/assets/29952952/2654c472-b68e-45d5-b3c4-05797b555a8a" width="50%">
+
+### Constraint
+> _A limitation from one component to another._
+
+_Code Syntax_
+
+Start Component```|--|```End Component ```@weight:```<numeric_value>
+
+_Example(s)_
+
+* Business```|--|```Cup of Tea
+
+* Cup of Tea```|--|```Cup ```@weight:```12
+
+_Illustration(s)_
+
+<img src="https://github.com/manishandankar/WMSS/assets/29952952/8233de45-bd3c-4a76-a651-1fd5f3dda49c" width="50%">
+
+### Focus Area
+
+_Code Syntax_
+
+```focus``` Name [Component1, Component2, ….] ```@style:``` <fill/hatch/crosshatch/dots> ```@transparency:```<0 to 1> ```@pitch:```<numeric_value> ```@color:```<name/hex> ```@angle:```<degrees> ```@border:```<numberic_value> ```@border-color:```<name/hex> ```label``` ```@x:```<X_offset> ```@y:```<Y_offset>
+
+_Example(s)_
+
+```focus``` Become A Tea King [Cup, Tea, Water] ```@style:```hatch ```@transparency:```1 ```@pitch:```20 ```@color:```green ```@angle:```45 ```@border:```2 ```@border-color:```green ```label``` ```@x:```80 ```@y:```-5
+
+_Illustration(s)_
+
+<img src="https://github.com/manishandankar/WMSS/assets/29952952/d8900231-a1c0-4d41-b39d-afadcc92af4e" width="50%">
 
 ### UserNeed
 
