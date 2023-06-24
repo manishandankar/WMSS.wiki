@@ -511,16 +511,6 @@ _Illustration(s)_
 
 <img src="https://github.com/manishandankar/WMSS/assets/29952952/cc9ff9ae-cc79-4733-a0ef-cc0f20df60a1" width="50%">
 
-### UserNeed
-
-_Code Syntax_
-
-_Example(s)_
-
-_Illustration(s)_
-
-<img src="" width="50%">
-
 ### Link A Sub-Map To A Component In A Parent Map
 > _Add a reference link to a submap. A component becomes a link to another Wardley Map._
 
@@ -536,3 +526,114 @@ _Illustration(s)_
 
 <img src="https://github.com/manishandankar/WMSS/assets/29952952/4cb29ed5-ca46-4001-a08e-5c062c18f543" width="50%">
 
+### Legends
+
+_Code Syntax_
+
+TBD
+
+_Example(s)_
+
+TDB
+
+_Illustration(s)_
+
+<img src="https://github.com/manishandankar/WMSS/assets/29952952/cfaf41b2-10dd-477e-9351-66de51653361" width="50%">
+
+### Shorthand for some of the keywords for WMSS
+
+_Code Syntax_
+
+> _Visibilty_
+
+```@v``` = ```@visibility``` 
+
+> _Stage_
+
+```@s``` = ```@stage```  
+
+> _Maturity_
+
+```@m``` = ```@maturity```
+
+> _Start Stage_
+
+```@ss``` = ```@start-stage``` 
+
+> _Start Maturity_
+
+```@sm``` = ```@start-maturity``` 
+
+> _End Stage_
+
+```@es``` = ```@end-stage``` 
+
+> _End Maturity_
+
+```@em``` = ```@end-maturity``` 
+
+> _Position_
+
+```@p``` = ```@position```
+
+> _Weight_
+
+```@wt``` = ```@weight```
+
+> _Label Alternate Use_
+
+```label``` ```@auto``` 
+
+_Instead of_ 
+
+```label``` ```@x:```<X_offset> ```@y:```<Y_offset> 
+
+> _Style_
+
+```@stl``` = ```@style```
+
+> _Transparency_
+ 
+```@t``` = ```@transparency```
+
+> _Pitch_
+
+```@pch`` = ```@pitch```
+
+> _Color_
+
+```@c``` = ```@color```
+
+> _Angle_
+
+```@a``` = ```@angle```
+
+> _Border_
+
+```@b``` = ```@border```
+
+> _Border Color_
+
+```@bc``` = ```@border-color```
+
+> _Consensus_
+
+```@cns``` = ```@consensus```
+
+_Example(s)_
+
+```component``` Kettle ```@v:```5 ```@s:```2 ```@m:```2 ```label``` ```@auto```
+
+```pipeline``` Kettle ```@ss:```3 ```@sm:```2 ```@es:```4 ```@em:```9
+
+Cup of Tea```|--|```Cup ```@wt:```12
+
+```evolve``` Kettle```->```Standard Kettle ```@s:```2 ```@m:```2 ```label``` ```@auto``` ```inertia``` ```@p:```0.5
+
+```focus``` [Cup, Tea, Water] ```@stl:```hatch ```@t:```1 ```@pch:```20 ```@c:```green ```@a:```45 ```@b:```2 ```@bc:```green
+
+```component``` Serverless ```@v:```8 ```@s:```4 ```@m:```3 ```@cns:```majority ```label``` ```@x:```80 ```@y:```3
+
+_Illustration(s)_
+
+None
