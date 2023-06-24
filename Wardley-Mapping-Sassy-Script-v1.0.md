@@ -113,7 +113,21 @@ _Example(s)_
 
 _Illustration(s)_
 
-<img src="https://github.com/manishandankar/WMSS/assets/29952952/f71dc5b2-d943-4c56-a1da-8b6f4de71f45" width="50%">
+<img src="https://github.com/manishandankar/WMSS/assets/29952952/3df8919b-dd24-469d-9dc9-7425facdce9c" width="50%">
+
+### Create a Market
+
+_Code Syntax_
+
+```market``` Name ```@visibility:```<9 to 1> ```@stage:```<1 to 4> ```@maturity:```<1 to 9> ```label``` ```@x:```<X_offset> ```@y:```<Y_offset>
+
+_Example(s)_
+
+```market``` Water Marketplace ```@visibility:```8 ```@stage:```4 ```@maturity:```2 ```label``` ```@x:```16 ```@y:```7
+
+_Illustration(s)_
+
+<img src="https://github.com/manishandankar/WMSS/assets/29952952/47142b08-3497-4713-97d2-dc355071765a" width="50%">
 
 ### UserNeed
 
