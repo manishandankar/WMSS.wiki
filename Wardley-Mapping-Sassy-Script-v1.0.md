@@ -475,6 +475,42 @@ _Illustration(s)_
 
 <img src="https://github.com/manishandankar/WMSS/assets/29952952/35668ba0-a90c-4454-ae8e-130887d660d0" width="50%">
 
+### Annotations
+
+_Code Syntax_
+
+```annotation``` Name/Number [(y1,x1),(y2,x2),…] First Annotation Text.
+
+```annotation``` Name/Number [(y'1,x'1),(y'2,x'2),…]  Second Annotation Text.
+
+```annotations``` ```@x:```<X_offset_from_origin> ```@y:```<Y_offset_from_origin>]
+
+_Example(s)_
+
+```annotation``` 1 [(0.43,0.49),(0.16,0.79)] Standardising power allows Kettles to evolve faster.
+
+```annotation``` 2 [(0.45, 0.78)] Hot water is obvious and well known.
+
+```annotations``` ```@x:```0.15 ```@y:```0.03
+
+_Illustration(s)_
+
+<img src="https://github.com/manishandankar/WMSS/assets/29952952/ff4925a3-913f-4ac2-b98a-4f6359fb95f6" width="50%">
+
+### Basic Shapes
+
+_Code Syntax_
+
+```shape``` Name ```@type:```<circle, triangle, rectangle, polygon, block-arrow..etc> ```@properties:```[```@name:```value, ```@name:```value,…]
+
+_Example(s)_
+
+```shape``` Pioneer ```@type:```rectangle ```@properties:```[```@width:```100, ```@length:```200]
+
+_Illustration(s)_
+
+<img src="https://github.com/manishandankar/WMSS/assets/29952952/cc9ff9ae-cc79-4733-a0ef-cc0f20df60a1" width="50%">
+
 ### UserNeed
 
 _Code Syntax_
@@ -485,12 +521,18 @@ _Illustration(s)_
 
 <img src="" width="50%">
 
-### UserNeed
+### Link A Sub-Map To A Component In A Parent Map
+> _Add a reference link to a submap. A component becomes a link to another Wardley Map._
 
 _Code Syntax_
 
+```submap``` ```@component:```Component Name ```@url:```\[Short Title\]\(URL\)
+
 _Example(s)_
+
+```submap``` ```@component:```Website ```@url:```\[This is a short title of a sub-map\]\(https://{fqdn}/.../\{sub_map_identifier\}\)
 
 _Illustration(s)_
 
-<img src="" width="50%">
+<img src="https://github.com/manishandankar/WMSS/assets/29952952/4cb29ed5-ca46-4001-a08e-5c062c18f543" width="50%">
+
