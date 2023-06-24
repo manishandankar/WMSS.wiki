@@ -1,11 +1,11 @@
 # Wardley Mapping Sassy Script v1.0 [Draft]
 The WMSS specifications allow Wardley Mappers to express Map As Code in a contextual manner.
 
-### Format
-###### 1. _User Need_
-###### 2. _Code Syntax_
-###### 3. Example(s)
-###### 4. Illustration(s) (if any)
+> **Format**
+> 1. _User Need_
+> 2. _Code Syntax_
+> 3. Example(s)
+> 4. Illustration(s) (if any)
 
 ## Specifications
 
