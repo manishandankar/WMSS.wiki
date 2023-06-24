@@ -175,10 +175,23 @@ _Code Syntax_
 
 _Example(s)_
 
+1. Without alternatives
+
+- ```pipeline``` Tea
+
+2. With alternatives
+
+- ```pipeline``` Tea ```@start-stage:```4 ```@start-maturity:```0 ```@end-stage:```4 ```@end-maturity:```7
 
 _Illustration(s)_
 
-<img src="" width="50%">
+1. Without alternatives
+
+<img src="https://github.com/manishandankar/WMSS/assets/29952952/5d67ec7c-1af8-43a5-a657-0064f03fd354" width="50%">
+
+2. With alternatives
+
+<img src="https://github.com/manishandankar/WMSS/assets/29952952/121dba86-147a-416d-b420-7c6396088fc1" width="50%">
 
 ### UserNeed
 
