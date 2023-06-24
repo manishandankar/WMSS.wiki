@@ -345,6 +345,40 @@ _Illustration(s)_
 
 <img src="https://github.com/manishandankar/WMSS/assets/29952952/d8900231-a1c0-4d41-b39d-afadcc92af4e" width="50%">
 
+### Accelerator/Decelerator
+
+_Code Syntax_
+
+* ```accelerator``` Component Name ```@x:```<X_offset> ```@y:```<Y_offset> ```label``` Label Name
+
+* ```decelerator``` Component Name ```@x:```<X_offset> ```@y:```<Y_offset> ```label``` Label Name
+
+_Example(s)_
+
+* ```accelerator``` Platform ```@x:```10 ```@y:```2 ```label``` Open
+
+* ```decelerator``` Compute ```@x:```2 ```@y:```2 ```label``` Fear, uncertainty & doubt
+
+_Illustration(s)_
+
+* Accelerator
+
+<img src="https://github.com/manishandankar/WMSS/assets/29952952/495c6d2c-9115-4c46-8ff5-4f8ac8ebc341" width="50%">
+
+* Decelerator
+
+<img src="https://github.com/manishandankar/WMSS/assets/29952952/99db2dff-3b8f-4c78-8dde-4f43fdb5a6a0" width="50%">
+
+### UserNeed
+
+_Code Syntax_
+
+_Example(s)_
+
+_Illustration(s)_
+
+<img src="" width="50%">
+
 ### UserNeed
 
 _Code Syntax_
