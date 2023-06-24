@@ -430,6 +430,51 @@ _Illustration(s)_
 2. With alternatives
 <img src="https://github.com/manishandankar/WMSS/assets/29952952/b6115c5b-5701-42eb-a381-912e98eee9a1" width="50%">
 
+### Arrow Head on Component Links
+
+_Code Syntax_
+
+* Anchor```-->```End Component
+
+* Start Component```<--```End Component
+
+* Start Component```-->```End Component
+
+_Example(s)_
+
+Kettle-->Power
+
+_Illustration(s)_
+
+<img src="https://github.com/manishandankar/WMSS/assets/29952952/d0a157ec-78cd-43f9-bf60-a78255f73c2a" width="50%">
+
+### Layers
+> _Imagine a map that consists of many layers, overlayed to show specific features on the map. Ex: Lakes only layer._
+
+_Code Syntax_
+
+```#layer``` Layer Name
+
+_...elements on the map that must be part of the layer..._
+
+```#endlayer```
+
+_Example(s)_
+
+```#layer``` Business Layer 
+
+```anchor``` Business ```@visibility:```9 ```@stage:```1 ```@maturity:```7
+
+```component``` Cup of Tea ```@visibility:```8 ```@stage:```3 ```@maturity:```7 ```label``` ```@x:```80 ```@y:```3
+
+Business```--```Cup of Tea
+
+```#endlayer```
+
+_Illustration(s)_
+
+<img src="https://github.com/manishandankar/WMSS/assets/29952952/35668ba0-a90c-4454-ae8e-130887d660d0" width="50%">
+
 ### UserNeed
 
 _Code Syntax_
@@ -440,3 +485,12 @@ _Illustration(s)_
 
 <img src="" width="50%">
 
+### UserNeed
+
+_Code Syntax_
+
+_Example(s)_
+
+_Illustration(s)_
+
+<img src="" width="50%">
