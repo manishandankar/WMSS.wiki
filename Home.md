@@ -10,6 +10,9 @@ Any suggestions for improvement must be proposed through PR against an issue in 
 
 Let's Map!
 
+## Specifications
+
+###### [WMSS v1.0 [Draft]](https://)
 
 
  
