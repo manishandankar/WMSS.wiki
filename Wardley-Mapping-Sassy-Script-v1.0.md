@@ -423,6 +423,11 @@ _Example(s)_
 
 _Illustration(s)_
 
+1. Without alternatives
+
+<img src="https://github.com/manishandankar/WMSS/assets/29952952/b2e19335-dea5-421b-a231-312486191596" width="50%">
+
+2. With alternatives
 <img src="https://github.com/manishandankar/WMSS/assets/29952952/b6115c5b-5701-42eb-a381-912e98eee9a1" width="50%">
 
 ### UserNeed
